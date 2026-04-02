@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator | Apexcify Technologys</title>
+    <link rel="stylesheet" href="cal.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="calculator-wrapper">
+        <!-- Header -->
+        <div class="calculator-header">
+            <h1>Scientific Calculator</h1>
+        </div>
+
+        <!-- Main Content -->
+        <div class="calculator-content">
+            <!-- History Panel -->
+            <div class="history-panel">
+                <div class="history-header">
+                    <i class="fas fa-history"></i>
+                    <h3>History</h3>
+                    <button class="clear-history-btn" id="clearHistoryBtn">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                </div>
+                <div class="history-list" id="historyList">
+                    <div class="empty-history">
+                        <i class="fas fa-calculator"></i>
+                        <p>No history</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Calculator Area -->
+            <div class="calculator-area">
+                <!-- Display -->
+                <div class="display-screen">
+                    <div class="previous-operation" id="previousOperation"></div>
+                    <div class="current-input" id="currentInput">0</div>
+                </div>
+
+                <!-- Mode Toggle -->
+                <div class="mode-toggle">
+                    <button class="mode-btn active" data-mode="basic">Basic</button>
+                    <button class="mode-btn" data-mode="scientific">Scientific</button>
+                </div>
+
+                <!-- Scientific Buttons -->
+                <div class="scientific-buttons" id="scientificButtons">
+                    <button class="calc-btn sci-btn" data-value="sin(">sin</button>
+                    <button class="calc-btn sci-btn" data-value="cos(">cos</button>
+                    <button class="calc-btn sci-btn" data-value="tan(">tan</button>
+                    <button class="calc-btn sci-btn" data-value="log(">log</button>
+                    <button class="calc-btn sci-btn" data-value="ln(">ln</button>
+                    <button class="calc-btn sci-btn" data-value="√(">√</button>
+                    <button class="calc-btn sci-btn" data-value="π">π</button>
+                    <button class="calc-btn sci-btn" data-value="e">e</button>
+                    <button class="calc-btn sci-btn" data-value="^">xʸ</button>
+                    <button class="calc-btn sci-btn" data-value="!">x!</button>
+                </div>
+
+                <!-- Basic Buttons -->
+                <div class="basic-buttons">
+                    <button class="calc-btn clear-btn" data-action="clear">AC</button>
+                    <button class="calc-btn clear-btn" data-action="delete">DEL</button>
+                    <button class="calc-btn" data-value="%">%</button>
+                    <button class="calc-btn operator" data-value="/">÷</button>
+                    
+                    <button class="calc-btn" data-value="7">7</button>
+                    <button class="calc-btn" data-value="8">8</button>
+                    <button class="calc-btn" data-value="9">9</button>
+                    <button class="calc-btn operator" data-value="*">×</button>
+                    
+                    <button class="calc-btn" data-value="4">4</button>
+                    <button class="calc-btn" data-value="5">5</button>
+                    <button class="calc-btn" data-value="6">6</button>
+                    <button class="calc-btn operator" data-value="-">-</button>
+                    
+                    <button class="calc-btn" data-value="1">1</button>
+                    <button class="calc-btn" data-value="2">2</button>
+                    <button class="calc-btn" data-value="3">3</button>
+                    <button class="calc-btn operator" data-value="+">+</button>
+                    
+                    <button class="calc-btn" data-value="0">0</button>
+                    <button class="calc-btn" data-value=".">.</button>
+                    <button class="calc-btn equals-btn" data-action="equals">=</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="calculator-footer">
+            <p>© 2024 Apexcify Technologys</p>
+            <div class="keyboard-hint">
+                <i class="fas fa-keyboard"></i> Keyboard supported
+            </div>
+        </div>
+    </div>
+
+    <script src="cal.js"></script>
+</body>
+</html>
